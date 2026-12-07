@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F8F5EF;
+  --color-sand: #DFD1BE;
+  --color-taupe: #A69380;
+  --color-gold: #B39A68;
+  --color-espresso: #292521;
+  --color-white: #FFFFFF;
+
+  --font-display-en: "Cormorant Garamond", Georgia, serif;
+  --font-body-en: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-display-ar: "Noto Naskh Arabic", Georgia, serif;
+  --font-body-ar: "Tajawal", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8F5EF;
+    color: #292521;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #F8F5EF;
+    color: #292521;
+  }
+
+  html[lang="ar"] body {
+    font-family: var(--font-body-ar);
+  }
+
+  html[lang="en"] body {
+    font-family: var(--font-body-en);
+  }
+
+  /* Protect Arabic cursive ligatures from Latin letter-spacing */
+  html[lang="ar"] [class*="tracking-"]:not([dir="ltr"]) {
+    letter-spacing: 0;
+  }
+
+  h1, h2, h3, .font-editorial {
+    text-wrap: balance;
+  }
+
+  html[lang="ar"] .font-editorial {
+    font-family: var(--font-display-ar);
+  }
+
+  html[lang="en"] .font-editorial {
+    font-family: var(--font-display-en);
+  }
+}
+
+.editorial-kicker {
+  font-size: 0.75rem;
+  color: #A69380;
+}
+
+html[lang="en"] .editorial-kicker {
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+html[lang="ar"] .editorial-kicker {
+  letter-spacing: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.paper-grain {
+  background-image: radial-gradient(rgba(41, 37, 33, 0.022) 0.5px, transparent 0.5px);
+  background-size: 16px 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

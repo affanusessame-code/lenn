@@ -1,0 +1,6 @@
+{
+  "name": "Lens Soma Studio | عدسة سوما",
+  "description": "استوديو عدسة سوما للتصوير الفني الفاخر في أبها منذ ٢٠١٨ — متخصصون في تصوير المواليد، الأطفال، العائلة، البيوتي، الأطعمة والعلامات التجارية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
